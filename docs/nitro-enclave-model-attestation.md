@@ -107,6 +107,6 @@ The key design change is not merely encrypting the model. It is tying **permissi
 
 ## Source architecture and lab notes
 
-The detailed learning repository contains the [complete architecture, diagrams, network paths, security decisions, and tested-versus-proposed boundaries](https://github.com/naren4b/learn-aws/blob/main/docs/attestation/complete-architecture.md). For the executable lab, see the [completed enclave application and runbook](https://github.com/naren4b/learn-aws/tree/main/labs/attestation-real-model/final-enclave).
+The detailed learning repository contains the [complete architecture, diagrams, network paths, security decisions, and tested-versus-proposed boundaries](https://github.com/naren4b/learn/blob/main/aws/docs/attestation/complete-architecture.md). For the executable lab, see the [completed enclave application and runbook](https://github.com/naren4b/learn/tree/main/aws/labs/attestation-real-model/final-enclave).
 
 **Next learning checkpoint:** Test a genuine cross-account vendor/customer design and one authenticated request through a real CPU-compatible model, with explicit prompt-data controls and negative KMS-policy tests.

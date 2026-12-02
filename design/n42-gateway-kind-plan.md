@@ -46,7 +46,7 @@ introducing cross-namespace policy in the first pass.
    list. Leave the updated Argo CD RBAC article untouched.
 5. Run a strict MkDocs build and diff checks before opening a review PR.
 
-## Scope for learn-gitlab
+## Scope for learn/gitlab
 
 The GitLab repository should contain only GitLab-specific resources:
 GitLab chart values, Argo CD Application or App-of-Apps definitions, and
